@@ -1,0 +1,22 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "experimentalSortImports": {
+    "internalPattern": [
+      "^@/",
+      "^components/",
+      "^hooks/",
+      "^utils/",
+      "^services/",
+      "^contexts/",
+      "^store/"
+    ],
+    "newlinesBetween": true,
+    "partitionByComment": true,
+    "singleAttributePerLine": true
+  },
+  "experimentalTailwindcss": {
+    "stylesheet": "./src/assets/css/main.css",
+    "attributes": ["class", "className"],
+    "functions": ["clsx", "cn"]
+  }
+}
